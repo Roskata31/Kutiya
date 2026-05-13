@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<title>Когато си ядосан</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#0f2a4d,#1f4f7a,#3b7bbf);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* основен контейнер */
+.container {
+    margin: 60px 20px;
+    max-width: 900px;
+    width: 100%;
+}
+
+/* заглавие */
+.container h2 {
+    color: rgb(2, 99, 110);
+}
+
+/* layout текст + снимка */
+.content-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* текст */
+.text-box {
+    flex: 1;
+    min-width: 280px;
+    color: rgb(2, 99, 110);
+}
+
+.text-box p {
+    text-align: left;
+    line-height: 1.6;
+}
+
+/* снимка */
+.image-box {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-box img {
+    width: 220px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* spotify */
+.spotify-box {
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* бутон */
+button {
+    margin-top: 30px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #4da3ff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 12px rgba(77,163,255,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Когато си ядосан</h2>
+
+    <div class="content-wrapper">
+
+        <div class="text-box">
+
+            <p>
+                Нанчи,<br><br>
+
+                Ако си тук, значи има нещо,което те е накарало да се почувстваш напрегнат, ядосан или неспокоен.<br><br>
+
+                Искам да знаеш,че това, което чувстваш, е напълно нормално.<br>
+                Ядът не те прави лош човек. Той просто показва, че нещо е било важно за теб.<br><br>
+
+                Понякога се натрупва твърде много — думи, ситуации, мисли… и всичко това избухва наведнъж.<br>
+                Но това не означава, че нещо с теб не е наред.<br>
+                Означава само, че си човек.<br><br>
+
+                Сега не е моментът да решаваш всичко.<br>
+                Не е моментът да доказваш нещо на някого.<br>
+                Не е моментът да бъдеш перфектен.<br><br>
+
+                Сега е моментът просто да спреш.<br>
+                Да си поемеш въздух.<br><br>
+
+                Вдишай бавно… и издишай.<br>
+                Още веднъж.<br><br>
+
+                Нищо няма да се оправи за една секунда, но и нищо не трябва да се разваля повече.<br>
+                Това чувство е като вълна — силна, шумна, но временна.<br>
+                И точно като всяка вълна… тя се отдръпва.<br><br>
+
+                Не си сам в това.<br>
+                Дори когато ти се струва, че си затворен в собствените си мисли, аз съм там и ти давам спокойстие.<br><br>
+
+                Позволи си да не реагираш веднага.<br>
+                Позволи си да се успокоиш първо.<br>
+                После всичко друго.<br><br>
+
+                Аз съм тук. И тази страница е тук — точно за такива моменти.<br><br>
+
+                Ще мине. Винаги минава. 💙
+            </p>
+        </div>
+
+
+        <div class="spotify-box">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4L5rst3jgcIDeYID3xW2Du?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+    </div>
+
+    <button onclick="goTo('index.html')">⬅ Назад</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

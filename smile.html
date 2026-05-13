@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<title>Усмивка</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#e6f6ff,#bfe6ff,#8fd0ff);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+    margin: 60px 20px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.page-title {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 30px;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.text-box {
+    flex: 1;
+    min-width: 280px;
+    color: #1e3a5f;
+}
+
+.text-box p {
+    text-align: left;
+    line-height: 1.6;
+}
+
+.video-box {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    justify-content: center;
+}
+
+.video-box video {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #4da3ff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 12px rgba(77,163,255,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2 class="page-title">Отвори, когато имаш нужда от усмивка 😊</h2>
+
+    <div class="content-wrapper">
+
+        <div class="text-box">
+            <p>
+                Нанчи,<br><br>
+
+                Тази страница е тук не просто за да те развесели — а за да ти напомни колко естествено ти стои усмивката.<br><br>
+
+                Понякога забравяме да се усмихваме, не защото няма причини, а защото просто сме уморени.<br><br>
+
+                Но ти имаш нещо специално — когато се усмихнеш, стаята става по-лека.<br>
+                Светът около теб става по-спокоен.<br><br>
+
+                Пусни видеото, поеми дъх и си позволи да се отпуснеш.<br><br>
+
+                Усмивката ти е важна! Тя е слънце! И си заслужава да я виждаш по-често!
+                Както и аз искам да виждам само това на лицето ти! 💙
+            </p>
+        </div>
+
+        <div class="video-box">
+            <video controls>
+                <source src="smile.mp4" type="video/mp4">
+                Твоят браузър не поддържа видео.
+            </video>
+        </div>
+
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/2Y14_U3sVUY?si=FJk5V8FPFl984wtx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <button onclick="goTo('index.html')">⬅ Назад</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

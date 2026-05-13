@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дигитална кутия за усмивки</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#d6f0ff,#a8d8ff,#7cc7ff);
+}
+h1 { color:#1e3a5f;
+    color: #1e3a5f;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(120, 200, 255, 0.6),
+                 0 0 16px rgba(120, 200, 255, 0.4),
+                 0 0 24px rgba(120, 200, 255, 0.2);
+    animation: glow 3s ease-in-out infinite alternate;
+}
+@keyframes glow {
+    from {
+        text-shadow: 0 0 6px rgba(120, 200, 255, 0.4),
+                     0 0 12px rgba(120, 200, 255, 0.3);
+    }
+    to {
+        text-shadow: 0 0 12px rgba(120, 200, 255, 0.8),
+                     0 0 24px rgba(120, 200, 255, 0.5),
+                     0 0 36px rgba(120, 200, 255, 0.3);
+    }
+}
+h3 { color:#2f6fb3; font-size:x-large}
+/* layout текст + снимка */
+.content-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.container {
+    text-align: center;
+}
+
+/* текстовият блок да е центриран */
+.text-box {
+    margin: 0 auto;
+    max-width: 700px;
+    text-align: center;
+    color: rgb(2, 99, 110);
+}
+
+/* параграфът също да е центриран */
+.text-box p {
+    text-align:center;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Дигитална кутия за усмивки 💙</h1>
+    <br><br>
+<div class="text-box">
+    <p>
+        Тази страница не е просто сайт.<br>
+        Това е малка "дигитална кутия за усмивки".<br>
+        Това е място, където оставих малки напомняния за теб - <br>
+        за моментите, в които забравяш колко много значиш. 💙<br><br>
+
+        Отваряй я, когато имаш нужда от светлина.<br>
+        Отваряй я, когато имаш нужда да си спомниш нещо важно - <br>
+        че не си сам, че си ценен и че някой мисли за теб. 💙
+    </p>
+</div>
+	<div style="margin:25px 0;">
+</div>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2E4Z2PQfLi8GuIDDZkI9tK?utm_source=generator" width="100%" height="220" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe> <h3>Отвори когато…</h3>
+
+    <button onclick="goTo('angry.html')">…си ядосан 😡</button>
+    <button onclick="goTo('smile.html')">…имаш нужда от усмивка 😊</button>
+    <button onclick="goTo('alone.html')">…се чувстваш сам 🫂</button>
+    <button onclick="goTo('important.html')">…искаш да си спомниш колко си важен ☀️</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

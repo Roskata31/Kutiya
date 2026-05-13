@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<title>Ти си важен</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#0f2a4d,#1f4f7a,#3b7bbf);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* основен контейнер */
+.container {
+    margin: 60px 20px;
+    max-width: 900px;
+    width: 100%;
+}
+
+/* layout текст + снимка */
+.content-wrapper {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* текст */
+.text-box {
+    flex: 1;
+    min-width: 280px;
+    color: rgb(2, 99, 110);
+}
+
+.text-box h2 {
+    color: rgb(2, 99, 110);
+    margin-bottom: 20px;
+}
+
+.text-box p {
+    text-align: left;
+    line-height: 1.6;
+}
+
+/* снимка */
+.image-box {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-box img {
+    width: 220px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* бутон */
+button {
+    margin-top: 30px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #4da3ff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 12px rgba(77,163,255,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Отвори когато искаш да си спомниш колко си важен ☀️</h2>
+    <div class="content-wrapper">
+
+        <div class="text-box">
+            
+
+            <p>
+                Нанчи,<br><br>
+
+                Ако си стигнал до тази страница, искам да спреш за момент и да прочетеш това внимателно.<br><br>
+
+                Ти си много повече, отколкото понякога си мислиш.<br>
+                За мен ти не си просто най-добър приятел — ти си човекът, който може да превърне обикновен момент в нещо хубаво, само с присъствието си.<br><br>
+
+                Ти си като слънце, което не избира кога да грее — просто го прави. И точно така озаряваш хората около себе си, дори когато не го осъзнаваш.<br><br>
+
+                Искам да помниш, че има значение кой си, не само какво правиш.<br>
+                И ти си човек, който оставя следа — тиха, но истинска.<br><br>
+
+                Ако някой ден се съмняваш в себе си, отвори това място отново.<br>
+                Тук винаги ще има напомняне, че ти си важен. Не заради нещо голямо, а просто защото съществуваш такъв, какъвто си.<br><br>
+
+                Благодаря ти, че си ти, Нанчи! 💙
+            </p>
+        </div>
+
+        <div class="image-box">
+            <img src="Nanchi.png" alt="Нанчи">
+        </div>
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1SF5ZAO1oUSduw2lHschoA?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+
+    <button onclick="goTo('index.html')">⬅ Назад</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

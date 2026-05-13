@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: all 0.5s ease;
+    overflow-x: hidden;
+}
+
+/* общ контейнер */
+.container {
+    background: rgba(255,255,255,0.9);
+    padding: 35px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 650px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+/* fade */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* бутони */
+button {
+    margin-top: 20px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    color: rgb(5, 95, 148);
+    cursor: pointer;
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: 0.3s;
+    background: #76b4f6;
+    width: 100%;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(77,163,255,0.5);
+}
+
+/* fade при смяна на страница */
+.fade-out {
+    opacity: 0;
+    transform: scale(0.98);
+    transition: 0.4s ease;
+}
+
+.content-wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap; /* важно за мобилни */
+}
+
+.image-box img {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    align-items: center;      /* вертикално центриране */
+    text-align: center;
+}
+
+.text-box {
+    max-width: 400px;
+    text-align: left;
+}
